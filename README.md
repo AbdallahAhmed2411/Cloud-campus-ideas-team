@@ -1,9 +1,11 @@
-# Cloud Auto-Scaling Campus Lab Manager
+## Proposed Idea
+A cloud-based resource management platform that dynamically scales university computing power based on real-time student demand:
+- Automated cloud auto-scaling that adds virtual computing instances during peak lab hours
+- Scheduled and idle-time shutdown policies to suspend unused cloud resources automatically
+- Centralized cloud monitoring dashboard tracking CPU usage, active sessions, and energy savings
+- Pay-as-you-go resource allocation model to handle semester-end project spikes smoothly
 
-## Problem Statement
-University computer labs and on-campus servers frequently operate at full capacity even during off-peak hours, resulting in significant electricity waste, high maintenance costs, and underutilized hardware. Conversely, during peak exam weeks and project deadlines, static local servers struggle to handle sudden spikes in student workloads, causing slow performance and system bottlenecks.
-
-## Target Users
-- University IT and cloud infrastructure administrators
-- Faculty members, course instructors, and lab supervisors
-- Undergraduate and postgraduate students using campus computing labs
+## Expected Benefits
+- Cuts university IT energy consumption and operational costs by eliminating idle server runtime
+- Guarantees smooth performance without system crashes during peak submission periods
+- Provides IT administrators with real-time visibility into campus computing demand
