@@ -22,4 +22,3 @@ A cloud-based resource management platform that dynamically scales university co
 - Cuts university IT energy consumption and operational costs by eliminating idle server runtime
 - Guarantees smooth performance without system crashes during peak submission periods
 - Provides IT administrators with real-time visibility into campus computing demand
--
